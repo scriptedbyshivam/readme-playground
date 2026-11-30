@@ -1,0 +1,27 @@
+{
+  "title": "Gif Collection",
+  "intro": "Hand-picked, optimized GIFs organized by category.",
+  "footer": "MIT License — see [LICENSE](LICENSE).",
+  "categories": [
+    "coding",
+    "work",
+    "fun",
+    "loading",
+    "social",
+    "emoji"
+  ],
+  "gif": [
+    {
+      "id": "hello-world",
+      "title": "Hello World",
+      "alt": "Hello World animation",
+      "category": "coding",
+      "file": "coding/hello-world.gif",
+      "width": 400,
+      "height": 225,
+      "size_kb": 180,
+      "url": "https://raw.githubusercontent.com/Shivam-Maurya-Dev/readme-playground/main/gifs/coding/hello-world.gif"
+    }
+  ],
+  "size_budget_kb": 2000
+}
