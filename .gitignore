@@ -1,0 +1,16 @@
+# Generated README — do not edit by hand
+README.md
+
+# Optimized GIFs (built by scripts)
+gifs/**/*.gif
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
