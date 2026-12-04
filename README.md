@@ -1,6 +1,6 @@
 <div align="center">
 
-# GIFs For Readme
+# Readme Assets Hub
 
 Made with 💜 by [Shivam Maurya](https://github.com/scriptedbyshivam)
 
