@@ -38,6 +38,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 ## Menu
 
+- [Awesome Banners](#awesome-banners-)
 - [Moving Logos](#moving-logos-)
 - [Animated Social Media Icons](#animated-social-media-icons-)
 - [Animated Emojis](#animated-emojis-)
@@ -46,11 +47,37 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 - [Hello, Nice to Meet You](#hello-nice-to-meet-you-)
 - [Work Culture (HD Visuals)](#work-culture-hd-visuals-)
 - [Extra Value Added](#extra-value-added-)
-- [Awesome Banners](#awesome-banners-)
 - [Cute Working Stickers](#cute-working-stickers-)
 - [Cool Avatars for GitHub Profile](#cool-avatars-for-github-profile-)
 
 <br>
+
+## Awesome Banners [🔝](#menu)
+
+
+
+
+- All In One
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" />
+
+<br><br>
+
+- Web Development
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/72903324-cf57-4e90-80a6-ed3c9734e0ed" width="900">
+<br><br>
+
+- Android Developer Challenge
+<img src="https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif" width="900">
+<br><br>
+
+- JavaScript is the Boss
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
+<br><br>
+
+- Hello Banner
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="600" alt="animated hello">
+
+<br><br>
 
 ## Moving Logos [🔝](#menu)
 
@@ -926,31 +953,6 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 - I skip documentation
 <img src="https://user-images.githubusercontent.com/74038190/216644507-4f06ea29-bf55-4356-aac0-d42751461a9d.gif" width="300">
 <br><br>
-
-## Awesome Banners [🔝](#menu)
-
-
-
-
-- All In One
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" />
-
-<br><br>
-
-- Web Development
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/72903324-cf57-4e90-80a6-ed3c9734e0ed" width="900">
-<br><br>
-
-- Android Developer Challenge
-<img src="https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif" width="900">
-<br><br>
-
-- JavaScript is the Boss
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
-<br><br>
-
-- Hello Banner
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="600" alt="animated hello">
 
 ## Cute Working Stickers [🔝](#menu)
 
