@@ -41,7 +41,6 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 - [Moving Logos](#moving-logos-)
 - [Animated Social Media Icons](#animated-social-media-icons-)
 - [Animated Emojis](#animated-emojis-)
-- [Animated Hello](#animated-hello-)
 - [Hello, Nice to Meet You](#hello-nice-to-meet-you-)
 - [Work Culture (HD Visuals)](#work-culture-hd-visuals-)
 - [Extra Value Added](#extra-value-added-)
@@ -183,12 +182,6 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" alt="Bullseye" width="120" />
 <img src="https://user-images.githubusercontent.com/74038190/216124356-9c152f5b-554d-400c-a2f3-84f0f0b9a627.png" alt="Face with Hand Over Mouth" width="120" />
 <img src="https://user-images.githubusercontent.com/74038190/216124372-27597c2f-74d4-4cef-993c-b27cab2ddc7f.png" alt="Astonished Face" width="120" />
-
-<br><br>
-
-## Animated Hello [🔝](#menu)
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 
 <br><br>
 
