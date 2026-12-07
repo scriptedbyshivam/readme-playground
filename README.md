@@ -76,6 +76,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 <br><br>
 
 
+<a id="cool-avatars-for-github-profile"></a>
 # <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="120" /> &nbsp; Cool Avatars for GitHub Profile &nbsp; <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="120" /> [🔝](#menu)
 
 <img src="https://user-images.githubusercontent.com/74038190/212259347-a485318e-d949-4b9f-9d38-35d0a566deb1.png" width="200" /><img src="https://user-images.githubusercontent.com/74038190/212262208-6e0cbfcb-1965-4b5e-9625-fee0a5d172d3.jpg" width="200" />
@@ -344,6 +345,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br><br>
 
+<a id="hello-nice-to-meet-you"></a>
 ## Hello, Nice to Meet You !! [🔝](#menu)
 
 ```
