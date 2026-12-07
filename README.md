@@ -35,13 +35,13 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 ## Menu
 
 - [Awesome Banners](#awesome-banners-)
-- [Cool Avatars for GitHub Profile](#cool-avatars-for-github-profile-)
+- [Cool Avatars for GitHub Profile](#cool-avatars-for-github-profile)
 - [Build Your Own Octocat](#build-your-own-octocat-)
 - [Moving Logos](#moving-logos-)
 - [Animated Social Media Icons](#animated-social-media-icons-)
 - [Animated Emojis](#animated-emojis-)
 - [Helpful GIFs](#helpful-gifs-)
-- [Hello, Nice to Meet You](#hello-nice-to-meet-you-)
+- [Hello, Nice to Meet You](#hello-nice-to-meet-you)
 - [Work Culture (HD Visuals)](#work-culture-hd-visuals-)
 - [Extra Value Added](#extra-value-added-)
 - [Cute Working Stickers](#cute-working-stickers-)
