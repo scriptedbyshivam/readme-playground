@@ -48,6 +48,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br>
 
+<a id="awesome-banners-"></a>
 ## Awesome Banners [🔝](#menu)
 
 
@@ -201,6 +202,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br>
 
+<a id="build-your-own-octocat-"></a>
 ## Build Your Own Octocat [🔝](#menu)
 
 > https://myoctocat.com/build-your-octocat/
@@ -240,6 +242,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br><br>
 
+<a id="moving-logos-"></a>
 ## Moving Logos [🔝](#menu)
 
 <div align="center">
@@ -271,6 +274,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 
 
+<a id="animated-social-media-icons-"></a>
 ## Animated Social Media Icons [🔝](#menu)
 
 <img src="https://user-images.githubusercontent.com/74038190/235294002-8aafea24-3179-45af-91d9-412ad7ff5359.gif" width="100"> <img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="100">
@@ -288,6 +292,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br><br>
 
+<a id="animated-emojis-"></a>
 ## Animated Emojis [🔝](#menu)
 
 > https://animated-fluent-emoji.vercel.app/
@@ -310,6 +315,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br><br>
 
+<a id="helpful-gifs-"></a>
 ## Helpful GIFs [🔝](#menu)
 
 <div align="">
@@ -373,6 +379,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 <br><br>
 
+<a id="work-culture-hd-visuals-"></a>
 ## Work Culture (HD Visuals) [🔝](#menu)
 
 - Multitasking
@@ -669,6 +676,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 
 
 
+<a id="extra-value-added-"></a>
 ## Extra Value Added [🔝](#menu)
 
 - Let's Catch
@@ -1072,6 +1080,7 @@ Feel free to mix, match, and personalize these GIFs to make your GitHub profile 
 <img src="https://user-images.githubusercontent.com/74038190/216644507-4f06ea29-bf55-4356-aac0-d42751461a9d.gif" width="300">
 <br><br>
 
+<a id="cute-working-stickers-"></a>
 ## Cute Working Stickers [🔝](#menu)
 
 <img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="160" /><img src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" width="160" />
